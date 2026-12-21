@@ -1,0 +1,12 @@
+{
+  "name": "bulut-okey",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bulut Okey gerçek zamanlı çok oyunculu masa oyunu",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
